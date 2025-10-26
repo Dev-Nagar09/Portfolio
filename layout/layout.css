@@ -1,0 +1,195 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.head {
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.container {
+    height: 675px;
+    background-image: url(tree.webp);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    margin-top: 10px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 20px;
+
+}
+
+.logo {
+    color: #f419f4;
+    font-size: 30px;
+    font-weight: 1000;
+    margin-left: 40px;
+    margin-top: 5px;
+}
+
+.btn {
+    height: 20px;
+    width: 80px;
+    background-color: #6619c1;
+    color: #fff;
+    border-style: none;
+    border-bottom-right-radius: 5px;
+    border-top-right-radius: 5px;
+}
+
+.T_btn {
+    margin-right: 20px;
+    margin-top: 10px;
+}
+
+/* Hero_section starts */
+
+.hero_box {
+    margin-left: 40px;
+}
+
+.txt {
+    margin-top: 100px;
+    font-size: 50px;
+    color: #fff;
+}
+
+.txt_1 {
+    font-size: 60px;
+    color: #6619c1;
+    margin-top: -20px;
+}
+
+.txt_2 {
+    font-size: 50px;
+    color: #fff;
+    margin-top: -20px;
+}
+
+.para {
+    font-size: 18px;
+    color: #fff;
+}
+
+.join_btn button {
+    height: 30px;
+    width: 100px;
+    background-color: #f419f4;
+    color: #fff;
+    border-radius: 5px;
+    margin-left: 50px;
+    margin-top: 30px;
+    border-style: none;
+}
+
+/* login page starts  */
+
+.login {
+    opacity: 0.6;
+    background-color: black;
+    height: 370px;
+    width: 300px;
+    transform: translate(700px, -220px);
+    border-radius: 10px;
+    border: 3px solid #f419f4;
+}
+
+.log {
+    color: #f419f4;
+    font-size: 25px;
+    text-align: center;
+    font-weight: 1000;
+
+}
+
+.Fname {
+    color: #fff;
+    margin-left: 10px;
+    margin-top: 30px;
+    width: 80px;
+}
+
+input {
+    width: 120px;
+}
+
+.Lname {
+    color: #fff;
+    margin-left: 10px;
+    margin-top: 30px;
+    width: 80px;
+    transform: translate(150px, -68px);
+
+}
+
+.pass {
+    color: #fff;
+    margin-left: 10px;
+    margin-top: -40px;
+}
+
+.confirm_pass {
+    color: #fff;
+    margin-left: 10px;
+    margin-top: 20px;
+}
+
+.log_btn button {
+    height: 30px;
+    width: 100px;
+    background-color: #f419f4;
+    color: #fff;
+    border-radius: 5px;
+    margin-left: 100px;
+    margin-top: 40px;
+    border-style: none;
+}
+
+.p {
+    color: #fff;
+    text-align: center;
+    margin-top: 5px;
+}
+
+a {
+    color: #f419f4;
+    text-decoration: none;
+}
+
+.social_links {
+    color: #fff;
+}
+
+.social-links {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.social-links a {
+    display: flex;
+    margin-left: 20px;
+    width: 40px;
+    height: 40px;
+    background-color: #6619c1;
+    border-radius: 50%;
+    color:#fff;
+    transition: all 0.3s ease;
+}
+
+.social-links a:hover {
+    background: var(--primary);
+    transform: translateY(-3px);
+}
